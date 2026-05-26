@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    image: event-loader
+    # Default command runs the tests. Override at the CLI to run other commands:
+    #   docker compose run --rm app php -v
+    #   docker compose run --rm app vendor/bin/phpunit --filter commits_events
+    command: ["vendor/bin/phpunit", "--colors=always"]

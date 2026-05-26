@@ -1,0 +1,12 @@
+.git/
+.idea/
+.vscode/
+.phpunit.cache/
+vendor/
+composer.lock
+*.log
+.DS_Store
+Thumbs.db
+Dockerfile
+.dockerignore
+README.md
